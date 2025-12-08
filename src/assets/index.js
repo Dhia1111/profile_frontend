@@ -26,12 +26,12 @@ import shopify from "./company/shopify.png";
 import starbucks from "./company/starbucks.png";
 import tesla from "./company/tesla.png";
 
-import carrent from "./carrent.png";
-import jobit from "./jobit.png";
+ import jobit from "./jobit.png";
 import tripguide from "./tripguide.png";
 import Securty from "./Securty.png";
 import Transformation from "./Transformation.png";
-
+import wooCommerce from "./woocommerce.png"
+import wordpress from "./wordpress.webp"
 
 export {Transformation,
   Securty,
@@ -60,8 +60,9 @@ export {Transformation,
   shopify,
   starbucks,
   tesla,
-  carrent,
+  wooCommerce,
   jobit,
   tripguide,
   HRM,
+  wordpress,
 };

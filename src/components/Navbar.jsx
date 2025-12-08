@@ -55,12 +55,7 @@ const Navbar = () => {
       
    
       
-         <li className={`${
-                active === "services" ? "text-thertiary " : "text-thertiary text-[15px]"
-              } hover:text-white text-[18px] font-medium cursor-pointer`}>       <a
-  href={`/SiteSetupChoicesForEntrepreneursPracticalGuide.pdf`}download="Website_Platform_Comparison_Full.pdf"rel="noopener noreferrer">
-  Tech Setups PDF
-              </a></li>
+     
           {navLinks.map((nav) => (
             <li
               key={nav.id}
@@ -79,7 +74,11 @@ const Navbar = () => {
               onClick={() => setActive("services")}
             ><HashLink to={`services`}>Services</HashLink></li>
 
-
+  <li className={`${
+                active === "PrivacyPolicy" ? "text-thertiary " : "text-thertiary text-[15px]"
+              } hover:text-white text-[18px] font-medium cursor-pointer`}
+              onClick={() => setActive("PrivacyPolicy")}
+            ><HashLink to={`PrivacyPolicy`}>Privacy Policy</HashLink></li>
         </ul>
 
         <div className='sm:hidden flex flex-1 justify-end items-center'>

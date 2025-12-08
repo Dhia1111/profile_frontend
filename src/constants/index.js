@@ -17,9 +17,9 @@ import {
   figma,
   docker,
   Securty,
-  carrent,
-  jobit,
-  threejs,HRM
+   jobit,
+  threejs,HRM,wooCommerce,
+  wordpress
 } from "../assets";
 
 export const navLinks = [
@@ -38,7 +38,7 @@ export const navLinks = [
   {
     id: "contact",
     title: "Contact",
-  },
+  }, 
  
 ];
 
@@ -49,14 +49,20 @@ const services = [
     link:"Web_development"
 
   },
+    {
+    title: "WordPress",
+    icon: wordpress,
+        link:"WooCommerce"
+
+  },
   {
-    title: ".NetCore Development",
+    title: ".NetCore Development with ",
     icon: mobile,
         link:"ASP.NET_Core"
 
   },
   {
-    title: "Backend Developer",
+    title: "Backend Developer With Restful APIs",
     icon: backend,
         link:"Software_development"
 
@@ -186,23 +192,7 @@ const testimonials = [
 ];
 
 const projects = [
-  {
-    name: "Driving License Management System (DVLD)",
-    description:
-      "A comprehensive system for managing driver and vehicle licenses, built to streamline services typically handled by government licensing departments. The system covers end-to-end processes, from issuing new licenses to handling renewals, replacements, and international licenses, ensuring accurate records and regulatory compliance.",
-    tags: [
-      {
-        name: "Windows form",
-        color: "bg-gradient-to-r from-blue-500 to-blue-700",
-      },
-       {
-        name: ".Net fram work",
-        color: "bg-gradient-to-r from-green-500 to-green-700",
-      },
-    ],
-    image: carrent,
-    source_code_link: "https://github.com/Dhia1111",
-  },
+ 
   {
     name: "E-Commerce Platform with Secure Payments",
     description:"A full-stack web application built with a .NET Core backend and React/Next.js frontend, designed for scalable online stores. It includes features like product management, user authentication, Stripe-based secure payments (with 3D Secure), GeoNames-powered location validation, and an admin dashboard for inventory and order control. This platform solves key challenges for online retailers by ensuring secure transactions, smooth shopping experiences, and efficient store management." ,
@@ -242,6 +232,29 @@ const projects = [
     image: HRM,
     source_code_link: "https://github.com/Dhia1111/",
   },
+   {
+    name: "WooCommerce",
+    description:"small to large-sized online merchants built using wordPress with  plugin  woocommerce , stripe , email service ..."
+    , tags: [
+      {
+        name: "WordPress",
+        color: "bg-gradient-to-r from-blue-500 to-blue-700",
+      },
+      {
+        name: "WooCommerce",
+        color: "bg-gradient-to-r from-green-500 to-green-700",
+      },
+      {
+        name: "Stripe",
+        color: "bg-gradient-to-r from-green-500 to-green-700",
+      },
+        
+    
+    ],
+    image: wooCommerce,
+    source_code_link: "",
+  },
+   
  
 ];
 

@@ -2,8 +2,7 @@ import {  useState } from "react";
 import emailjs from "@emailjs/browser";
 import { SectionWrapper } from "../hoc";
 import { motion } from "framer-motion";
-import { fadeIn } from "../utils/motion";
-
+ 
 const  Services=()=> {
   const [step, setStep] = useState(1);
   const [service, setService] = useState(null);
@@ -81,7 +80,7 @@ return
 
   return (
   <div>
-      <motion.div    variants={fadeIn("down", "tween", 0.1, 1)} >
+      <motion.div     >
        <div className=" p-0 text-center text-white">
       <h1 className="text-4xl font-bold mb-6">Our Services</h1>
       <p className="text-lg mb-10">Choose from flexible packages tailored to your business needs.</p>

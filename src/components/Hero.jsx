@@ -14,14 +14,18 @@ const Hero = () => {
         </div>
 
         <div>
-          <h1 className={`${styles.heroHeadText} text-white`}>
-             <span className='text-[#2a344d]'>SoftWareLink</span>
-          </h1>
-          <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-           Custom web systems for growing startups — recover 40% lost sales,  <br className='sm:block hidden' />
-       SEO optimization , boost ROI & own your client data.   specializing in e-commerce &<br className='sm:block hidden' />
-       D2C systems.
-           </p>
+         <h1 className={`${styles.heroHeadText} text-white`}>
+  <span className="text-[#2a344d]">SoftWareLink</span>
+</h1>
+
+<p className={`${styles.heroSubText} mt-2 text-white-100`}>
+  Custom e-commerce and WooCommerce systems for scaling businesses — recover up to 40% lost sales,
+  <br className="sm:block hidden" />
+  performance-focused SEO, higher ROI, and full ownership of your customer data.
+  <br className="sm:block hidden" />
+  Specialized in WooCommerce, D2C architecture, and high-conversion product systems.
+</p>
+
         </div>
       </div>
 

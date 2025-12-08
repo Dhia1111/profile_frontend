@@ -5,7 +5,7 @@ import {
   createRoutesFromElements,
   Outlet,
 } from "react-router-dom";
-import { About, Contact, Experience, Feedbacks, Hero, Navbar, Tech, Works,Services } from "./components";
+import { About, Contact, Experience, Feedbacks, Hero, Navbar, Tech, Works,Services,PrivacyPolicy } from "./components";
 
 // Layout with Navbar shared across pages
 const RootLayout = () => {
@@ -51,6 +51,7 @@ const router = createBrowserRouter(
     <Route path="/" element={<RootLayout />}>
       <Route index element={<LandingPage />} />
       <Route path="services" element={<ServicesPage />} />
+            <Route path="PrivacyPolicy" element={<PrivacyPolicy/>} />
     </Route>
   )
 );

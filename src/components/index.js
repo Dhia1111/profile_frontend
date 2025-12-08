@@ -7,7 +7,7 @@ import Works from "./Works";
 import Feedbacks from "./Feedbacks";
 import Contact from "./Contact";
 import Services from "./Services";
-
+import PrivacyPolicy from "./Privacy";
 
 export {
   Hero,
@@ -19,4 +19,5 @@ export {
   Feedbacks,
   Contact,
   Services,
+  PrivacyPolicy,
 }

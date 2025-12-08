@@ -54,6 +54,7 @@ const About = () => {
             <a href="https://en.wikipedia.org/wiki/TypeScript"  target="_blank" rel="noopener noreferrer"> ts </a>
              <a href="https://en.wikipedia.org/wiki/CSS" target="_blank" rel="noopener noreferrer" > css </a>
          <a href="https://en.wikipedia.org/wiki/HTML"  target="_blank" rel="noopener noreferrer"> html </a>
+                           <a href="https://en.wikipedia.org/wiki/WordPress"  target="_blank" rel="noopener noreferrer"> WordPress </a>
           and expertise in frameworks like  <a href="https://react.dev/" target="_blank" rel="noopener noreferrer" > React </a>,
           <a href="https://dotnet.microsoft.com/en-us/apps/aspnet"  target="_blank" rel="noopener noreferrer"> ASP.Net Core </a>,and
          I'm a quick learner and collaborate closely with web Design Agencies and D2C to
