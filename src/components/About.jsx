@@ -47,19 +47,17 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className='mt-4 text-thertiary text-[17px] max-w-3xl leading-[30px]'
       >
-        I'm a skilled software developer with experience in many programing languges 
-        <a href="https://learn.microsoft.com/en-us/dotnet/csharp/"  target="_blank" rel="noopener noreferrer" > C# </a>
-         <a href="https://en.wikipedia.org/wiki/C++"  target="_blank" rel="noopener noreferrer" > C++ </a>
-           <a href="https://en.wikipedia.org/wiki/JavaScript"  target="_blank" rel="noopener noreferrer" >js </a>
-            <a href="https://en.wikipedia.org/wiki/TypeScript"  target="_blank" rel="noopener noreferrer"> ts </a>
-             <a href="https://en.wikipedia.org/wiki/CSS" target="_blank" rel="noopener noreferrer" > css </a>
-         <a href="https://en.wikipedia.org/wiki/HTML"  target="_blank" rel="noopener noreferrer"> html </a>
-                           <a href="https://en.wikipedia.org/wiki/WordPress"  target="_blank" rel="noopener noreferrer"> WordPress </a>
-          and expertise in frameworks like  <a href="https://react.dev/" target="_blank" rel="noopener noreferrer" > React </a>,
-          <a href="https://dotnet.microsoft.com/en-us/apps/aspnet"  target="_blank" rel="noopener noreferrer"> ASP.Net Core </a>,and
-         I'm a quick learner and collaborate closely with web Design Agencies and D2C to
-        create efficient, scalable, and user-friendly solutions that solve
-        real-world problems. Let's work together to bring your ideas to life!
+        I'm a full-stack software developer with expertise in 
+        <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noopener noreferrer">C#</a>,
+        <a href="https://en.wikipedia.org/wiki/C++" target="_blank" rel="noopener noreferrer">C++</a>,
+        <a href="https://en.wikipedia.org/wiki/JavaScript" target="_blank" rel="noopener noreferrer">JavaScript</a>,
+        <a href="https://en.wikipedia.org/wiki/TypeScript" target="_blank" rel="noopener noreferrer">TypeScript</a>,
+        and modern frameworks like
+        <a href="https://react.dev/" target="_blank" rel="noopener noreferrer">React</a>,
+        <a href="https://dotnet.microsoft.com/en-us/apps/aspnet" target="_blank" rel="noopener noreferrer">ASP.NET Core</a>.
+        I specialize in building multi-tenant SaaS platforms, secure payment systems,
+        and scalable RESTful APIs. I'm available for freelance projects and full-time opportunities —
+        let's build something great together!
       </motion.p>
 
       <div className='mt-20 flex flex-wrap gap-10'>
