@@ -18,8 +18,8 @@ import {
   docker,
   Securty,
    jobit,
-  threejs,HRM,wooCommerce,
-  wordpress
+  threejs,HRM,
+  subflow
 } from "../assets";
 
 export const navLinks = [
@@ -49,26 +49,21 @@ const services = [
     link:"Web_development"
 
   },
-    {
-    title: "WordPress",
-    icon: wordpress,
-        link:"WooCommerce"
-
-  },
+    
   {
-    title: ".NetCore Development with ",
+    title: ".NET Core Development",
     icon: mobile,
         link:"ASP.NET_Core"
 
   },
   {
-    title: "Backend Developer With Restful APIs",
+    title: "Multi-Tenant SaaS Architecture",
     icon: backend,
-        link:"Software_development"
+        link:"Multi-tenancy"
 
   },
   {
-    title: "Services Integrations",
+    title: "RESTful API Development & Integrations",
     icon: Services,
         link:"Software_development"
 
@@ -192,7 +187,30 @@ const testimonials = [
 ];
 
 const projects = [
- 
+  {
+    name: "Multi-Tenant SaaS Dashboard",
+    description:"A full-featured SaaS subscription management platform built with ASP.NET Core 8 and React. Supports multi-tenant data isolation, Stripe payment processing, configurable pricing plans, permission-based feature access, JWT authentication with Google OAuth, and business analytics dashboards. Designed to let SaaS founders launch subscription products without rebuilding billing infrastructure.",
+       tags: [
+      {
+        name: "ASP.NET Core",
+        color: "bg-gradient-to-r from-purple-500 to-purple-700",
+      },
+      {
+        name: "React",
+        color: "bg-gradient-to-r from-blue-500 to-blue-700",
+      },
+      {
+        name: "PostgreSQL",
+        color: "bg-gradient-to-r from-cyan-500 to-cyan-700",
+      },
+      {
+        name: "Stripe",
+        color: "bg-gradient-to-r from-green-500 to-green-700",
+      },
+    ],
+    image: subflow,
+    source_code_link: "https://github.com/Dhia1111/subflow",
+  },
   {
     name: "E-Commerce Platform with Secure Payments",
     description:"A full-stack web application built with a .NET Core backend and React/Next.js frontend, designed for scalable online stores. It includes features like product management, user authentication, Stripe-based secure payments (with 3D Secure), GeoNames-powered location validation, and an admin dashboard for inventory and order control. This platform solves key challenges for online retailers by ensuring secure transactions, smooth shopping experiences, and efficient store management." ,
@@ -208,52 +226,10 @@ const projects = [
     
     ],
     image: jobit,
-    source_code_link: "https://github.com/Dhia1111",
+    source_code_link: "https://github.com/Dhia1111/ecommerce_backend1",
   },
-  {
-    name: "HRM",
-    description:"Human resource management system build on two Different technology  Web/DeskTop "
-    , tags: [
-      {
-        name: "react",
-        color: "bg-gradient-to-r from-blue-500 to-blue-700",
-      },
-      {
-        name: "Asp.net Core",
-        color: "bg-gradient-to-r from-green-500 to-green-700",
-      },
-      {
-        name: ".Net FramWork",
-        color: "bg-gradient-to-r from-green-500 to-green-700",
-      },
-        
-    
-    ],
-    image: HRM,
-    source_code_link: "https://github.com/Dhia1111/",
-  },
-   {
-    name: "WooCommerce",
-    description:"small to large-sized online merchants built using wordPress with  plugin  woocommerce , stripe , email service ..."
-    , tags: [
-      {
-        name: "WordPress",
-        color: "bg-gradient-to-r from-blue-500 to-blue-700",
-      },
-      {
-        name: "WooCommerce",
-        color: "bg-gradient-to-r from-green-500 to-green-700",
-      },
-      {
-        name: "Stripe",
-        color: "bg-gradient-to-r from-green-500 to-green-700",
-      },
-        
-    
-    ],
-    image: wooCommerce,
-    source_code_link: "",
-  },
+
+  
    
  
 ];

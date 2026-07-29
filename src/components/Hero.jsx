@@ -15,15 +15,15 @@ const Hero = () => {
 
         <div>
          <h1 className={`${styles.heroHeadText} text-white`}>
-  <span className="text-[#2a344d]">SoftWareLink</span>
+  Hi, I'm <span className="text-[#2a344d]">Dhia Eddine</span>
 </h1>
 
 <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-  Custom e-commerce and WooCommerce systems for scaling businesses — recover up to 40% lost sales,
+  Full-stack developer crafting scalable web systems, multi-tenant SaaS platforms,
   <br className="sm:block hidden" />
-  performance-focused SEO, higher ROI, and full ownership of your customer data.
+  and secure e-commerce solutions. From architecture to deployment —
   <br className="sm:block hidden" />
-  Specialized in WooCommerce, D2C architecture, and high-conversion product systems.
+  I build software that solves real problems.
 </p>
 
         </div>

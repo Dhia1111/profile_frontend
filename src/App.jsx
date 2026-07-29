@@ -5,7 +5,7 @@ import {
   createRoutesFromElements,
   Outlet,
 } from "react-router-dom";
-import { About, Contact, Experience, Feedbacks, Hero, Navbar, Tech, Works,Services,PrivacyPolicy } from "./components";
+import { About, Contact, Experience, Feedbacks, Hero, Navbar, Tech, Works,PrivacyPolicy } from "./components";
 
 // Layout with Navbar shared across pages
 const RootLayout = () => {
@@ -37,20 +37,13 @@ const LandingPage = () => {
 };
 
 // Services page (where you’ll put the pricing calculator later)
-const ServicesPage = () => {
-  return (
-   
-          <Services/>
 
-  );
-};
 
 // Router setup
 const router = createBrowserRouter(
   createRoutesFromElements(
     <Route path="/" element={<RootLayout />}>
       <Route index element={<LandingPage />} />
-      <Route path="services" element={<ServicesPage />} />
             <Route path="PrivacyPolicy" element={<PrivacyPolicy/>} />
     </Route>
   )

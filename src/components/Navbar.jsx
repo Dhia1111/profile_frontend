@@ -46,8 +46,8 @@ const Navbar = () => {
         >
           <img src={logo} alt='logo' className='w-10 h-10 rounded-full  object-contain ' />
           <p className='text-white text-[18px] font-bold cursor-pointer flex '>
-            SoftWareLink &nbsp;
-            <Link to="/"  className='sm:block hidden'> | Get the right tech </Link>
+            Dhia &nbsp;
+            <span className='sm:block hidden'> | Full-Stack Developer </span>
           </p>
         </Link>
 
@@ -68,11 +68,7 @@ const Navbar = () => {
 
             </li>
           ))}
-         <li className={`${
-                active === "services" ? "text-thertiary " : "text-thertiary text-[15px]"
-              } hover:text-white text-[18px] font-medium cursor-pointer`}
-              onClick={() => setActive("services")}
-            ><HashLink to={`services`}>Services</HashLink></li>
+       
 
   <li className={`${
                 active === "PrivacyPolicy" ? "text-thertiary " : "text-thertiary text-[15px]"
@@ -95,12 +91,7 @@ const Navbar = () => {
             } p-6 black-gradient absolute top-20 right-0 mx-4 my-2 min-w-[140px] z-10 rounded-xl`}
           >
             <ul className='list-none flex justify-end items-start flex-1 flex-col gap-4'>
-         <li className={`${
-                active === "services" ? "text-thertiary " : "text-thertiary text-[15px]"
-              } hover:text-white text-[18px] font-medium cursor-pointer`}>       <a 
-  href={`/SiteSetupChoicesForEntrepreneursPracticalGuide.pdf`}download="Website_Platform_Comparison_Full.pdf"rel="noopener noreferrer">
-  Tech Setups PDF
-              </a></li>
+      
           {navLinks.map((nav) => (
             <li
               key={nav.id}
@@ -113,11 +104,7 @@ const Navbar = () => {
 
             </li>
           ))}
-         <li className={`${
-                active === "services" ? "text-thertiary " : "text-thertiary text-[15px]"
-              } hover:text-white text-[18px] font-medium cursor-pointer`}
-              onClick={() => setActive("services")}
-            ><HashLink to={`services`}>Services</HashLink></li>
+       
 
  </ul>
           </div>
