@@ -1,0 +1,11 @@
+﻿[
+    {
+        "id":  "job01",
+        "slug":  "fisher-enterprise-applications-developer-dubai",
+        "company":  "Fisher Human Resource Consultancies",
+        "location":  "Dubai, UAE",
+        "header":  "Enterprise Applications Developer | .NET & Integration",
+        "summary":  "Enterprise-minded full-stack engineer specializing in C#, ASP.NET Core (.NET 8), SQL Server, and PostgreSQL, with a focus on RESTful APIs, web-service integration, and secure backend services. Built multi-tenant platforms end-to-end (data modeling, RBAC, integrations, automation, Docker/CI) and is eager to apply this foundation to Microsoft Dynamics 365, ERP/CRM, and the Power Platform.",
+        "title":  "Enterprise Applications Developer"
+    }
+]

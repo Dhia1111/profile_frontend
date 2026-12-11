@@ -1,0 +1,131 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 1.2cm 1.5cm 1.4cm 1.5cm;
+  }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 10pt;
+    line-height: 1.42;
+    color: #111;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 10pt;
+  }
+  h1 {
+    font-size: 18pt;
+    margin: 0 0 4pt 0;
+    letter-spacing: 0.6pt;
+    text-transform: uppercase;
+  }
+  .contact {
+    font-size: 9pt;
+    color: #333;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8pt;
+  }
+  section {
+    margin-top: 10pt;
+  }
+  h2 {
+    font-size: 11pt;
+    margin: 0 0 6pt 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5pt;
+    border-bottom: 1.2pt solid #222;
+    padding-bottom: 1pt;
+  }
+  .summary p {
+    margin: 0;
+    text-align: justify;
+  }
+  ul.skills {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6pt 10pt;
+    list-style: none;
+  }
+  ul.skills li {
+    background: #f4f4f4;
+    border: 1pt solid #e1e1e1;
+    border-radius: 8pt;
+    padding: 2pt 6pt;
+    font-size: 9pt;
+  }
+  .project {
+    margin-bottom: 8pt;
+  }
+  .project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 2pt;
+  }
+  .project-title {
+    font-weight: 700;
+    font-size: 10pt;
+  }
+  .project-tech {
+    font-size: 8.5pt;
+    color: #333;
+    font-style: italic;
+  }
+  .project ul {
+    margin: 2pt 0 0 12pt;
+    padding: 0;
+  }
+  .project li {
+    margin-bottom: 2pt;
+    text-align: justify;
+  }
+  .education {
+    margin-top: 8pt;
+  }
+  .edu-line {
+    display: flex;
+    justify-content: space-between;
+  }
+  .edu-degree {
+    font-weight: 600;
+  }
+  .edu-year {
+    color: #333;
+  }
+  .cover {
+    margin: 2cm 1.8cm 0 1.8cm;
+    font-size: 10pt;
+  }
+  .cover p {
+    margin: 6pt 0;
+    text-align: justify;
+  }
+  .cover .addr {
+    margin-bottom: 14pt;
+  }
+  .cover .date {
+    margin-bottom: 10pt;
+  }
+  .cover .closing {
+    margin-top: 10pt;
+  }
+</style>
+</head>
+<body>
+  <div id="resume-root"></div>
+</body>
+</html>

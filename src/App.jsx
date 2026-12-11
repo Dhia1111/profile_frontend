@@ -5,52 +5,50 @@ import {
   createRoutesFromElements,
   Outlet,
 } from "react-router-dom";
-import { About, Contact, Experience, Feedbacks, Hero, Navbar, Tech, Works,PrivacyPolicy } from "./components";
+import {
+  About,
+  Contact,
+  Education,
+  Experience,
+  Hero,
+  Navbar,
+  PrivacyPolicy,
+  Skills,
+  Works,
+} from "./components";
 
-// Layout with Navbar shared across pages
-const RootLayout = () => {
-  return (
-    <div className="relative z-0 bg-primary">
-      <Navbar />
-      <Outlet /> {/* Where child routes render */}
+const RootLayout = () => (
+  <div className='relative z-0 min-h-screen bg-primary'>
+    <Navbar />
+    <Outlet />
+  </div>
+);
+
+const LandingPage = () => (
+  <>
+    <div className='bg-accent/5'>
+      <Hero />
     </div>
-  );
-};
+    <About />
+    <Skills />
+    <Education />
+    <Experience />
+    <Works />
+    <div className='relative z-0'>
+      <Contact />
+    </div>
+  </>
+);
 
-// Landing page (your current sections)
-const LandingPage = () => {
-  return (
-    <>
-      <div className="bg-hero-pattern bg-cover bg-no-repeat bg-center">
-        <Hero />
-      </div>
-      <About />
-      <Experience />
-      <Tech />
-      <Works />
-      <Feedbacks />
-      <div className="relative z-0">
-        <Contact />
-      </div>
-    </>
-  );
-};
-
-// Services page (where you’ll put the pricing calculator later)
-
-
-// Router setup
 const router = createBrowserRouter(
   createRoutesFromElements(
-    <Route path="/" element={<RootLayout />}>
+    <Route path='/' element={<RootLayout />}>
       <Route index element={<LandingPage />} />
-            <Route path="PrivacyPolicy" element={<PrivacyPolicy/>} />
+      <Route path='PrivacyPolicy' element={<PrivacyPolicy />} />
     </Route>
   )
 );
 
-const App = () => {
-  return <RouterProvider router={router} />;
-};
+const App = () => <RouterProvider router={router} />;
 
 export default App;

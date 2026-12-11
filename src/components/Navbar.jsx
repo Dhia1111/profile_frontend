@@ -12,101 +12,112 @@ const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      const scrollTop = window.scrollY;
-      if (scrollTop > 100) {
-        setScrolled(true);
-      } else {
-        setScrolled(false);
-      }
-    };
-
+    const handleScroll = () => setScrolled(window.scrollY > 100);
     window.addEventListener("scroll", handleScroll);
-
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  const linkClass = (id) =>
+    `border-b-2 pb-1 text-sm font-medium transition-colors ${
+      active === id
+        ? "border-accent text-white"
+        : "border-transparent text-secondary hover:text-white"
+    }`;
+
   return (
     <nav
-      className={`${
-        styles.paddingX
-      } w-full flex items-center py-5 fixed top-0 z-20 ${
-        scrolled ? "bg-primary" : "bg-transparent"
+      className={`${styles.paddingX} fixed top-0 z-20 w-full py-5 ${
+        scrolled ? "border-b border-white/10 bg-primary/95 backdrop-blur" : "bg-transparent"
       }`}
     >
-      <div className='w-full flex justify-between items-center max-w-7xl mx-auto'>
-      
+      <div className='mx-auto flex w-full max-w-7xl items-center justify-between gap-6'>
         <Link
           to='/'
-          className='flex items-center gap-2'
+          className='flex items-center gap-3'
           onClick={() => {
             setActive("");
             window.scrollTo(0, 0);
           }}
         >
-          <img src={logo} alt='logo' className='w-10 h-10 rounded-full  object-contain ' />
-          <p className='text-white text-[18px] font-bold cursor-pointer flex '>
-            Dhia &nbsp;
-            <span className='sm:block hidden'> | Full-Stack Developer </span>
-          </p>
+          <img src={logo} alt='' aria-hidden='true' className='h-9 w-9 rounded-full object-contain' />
+          <span className='flex flex-col leading-tight'>
+            <span className='text-base font-semibold text-white'>Dhia Eddine</span>
+            <span className='hidden text-xs text-secondary sm:block'>Software Engineer</span>
+          </span>
         </Link>
 
-        <ul className='list-none hidden sm:flex flex-row gap-10'>
-      
-   
-      
-     
+        <ul className='hidden list-none items-center gap-6 md:flex'>
           {navLinks.map((nav) => (
-            <li
-              key={nav.id}
-              className={`${
-                active === nav.title ? "text-thertiary " : "text-thertiary text-[15px]"
-              } hover:text-white text-[18px] font-medium cursor-pointer`}
-              onClick={() => setActive(nav.title)}
-            >
-              <HashLink to={`/#${nav.id}`}>{nav.title}</HashLink>
-
+            <li key={nav.id}>
+              <HashLink
+                to={`/#${nav.id}`}
+                className={linkClass(nav.id)}
+                onClick={() => setActive(nav.id)}
+              >
+                {nav.title}
+              </HashLink>
             </li>
           ))}
-       
-
-  <li className={`${
-                active === "PrivacyPolicy" ? "text-thertiary " : "text-thertiary text-[15px]"
-              } hover:text-white text-[18px] font-medium cursor-pointer`}
+          <li>
+            <Link
+              to='/PrivacyPolicy'
+              className={linkClass("PrivacyPolicy")}
               onClick={() => setActive("PrivacyPolicy")}
-            ><HashLink to={`PrivacyPolicy`}>Privacy Policy</HashLink></li>
+            >
+              Privacy
+            </Link>
+          </li>
         </ul>
 
-        <div className='sm:hidden flex flex-1 justify-end items-center'>
-          <img
-            src={toggle ? close : menu}
-            alt='menu'
-            className='w-[28px] h-[28px] object-contain'
-            onClick={() => setToggle(!toggle)}
-          />
+        <div className='flex flex-1 justify-end md:hidden'>
+          <button
+            type='button'
+            aria-label={toggle ? "Close menu" : "Open menu"}
+            aria-expanded={toggle}
+            onClick={() => setToggle((current) => !current)}
+            className='rounded-lg border border-white/10 p-2'
+          >
+            <img
+              src={toggle ? close : menu}
+              alt=''
+              aria-hidden='true'
+              className='h-6 w-6 object-contain'
+            />
+          </button>
 
           <div
             className={`${
-              !toggle ? "hidden" : "flex"
-            } p-6 black-gradient absolute top-20 right-0 mx-4 my-2 min-w-[140px] z-10 rounded-xl`}
+              toggle ? "flex" : "hidden"
+            } absolute right-4 top-20 w-56 flex-col rounded-xl border border-white/10 bg-black-100 p-5 shadow-2xl`}
           >
-            <ul className='list-none flex justify-end items-start flex-1 flex-col gap-4'>
-      
-          {navLinks.map((nav) => (
-            <li
-              key={nav.id}
-              className={`${
-                active === nav.title ? "text-thertiary " : "text-thertiary text-[15px]"
-              } hover:text-white text-[18px] font-medium cursor-pointer`}
-              onClick={() => setActive(nav.title)}
-            >
-              <HashLink  to={`/#${nav.id}`} >{nav.title}</HashLink>
-
-            </li>
-          ))}
-       
-
- </ul>
+            <ul className='flex list-none flex-col gap-4'>
+              {navLinks.map((nav) => (
+                <li key={nav.id}>
+                  <HashLink
+                    to={`/#${nav.id}`}
+                    className={linkClass(nav.id)}
+                    onClick={() => {
+                      setActive(nav.id);
+                      setToggle(false);
+                    }}
+                  >
+                    {nav.title}
+                  </HashLink>
+                </li>
+              ))}
+              <li>
+                <Link
+                  to='/PrivacyPolicy'
+                  className={linkClass("PrivacyPolicy")}
+                  onClick={() => {
+                    setActive("PrivacyPolicy");
+                    setToggle(false);
+                  }}
+                >
+                  Privacy
+                </Link>
+              </li>
+            </ul>
           </div>
         </div>
       </div>

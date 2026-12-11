@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dhia Eddine Djarallah - Enterprise Applications Developer</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 1.8cm 1.3cm 1.1cm 1.5cm;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 9.6pt;
+    line-height: 1.5;
+    color: #1f2933;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  header { margin: 0; }
+  .role {
+    font-size: 21pt;
+    font-weight: bold;
+    color: #2c3e50;
+    margin: 0 0 6pt 0;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+  .contact {
+    font-size: 9pt;
+    color: #52606d;
+    margin: 0;
+  }
+  .contact .strong { color: #2c3e50; }
+  hr.divider {
+    border: 0;
+    height: 2.2pt;
+    background: #2c3e50;
+    margin: 12pt 0 0 0;
+  }
+  section { margin: 0; }
+  h2 {
+    font-size: 10.6pt;
+    font-weight: bold;
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 0.2pt;
+    margin: 13pt 0 0 0;
+    padding-bottom: 4pt;
+    border-bottom: 0.8pt solid #d9e2ec;
+  }
+  .summary p {
+    margin: 6pt 0 0 0;
+    text-align: justify;
+    line-height: 1.52;
+  }
+  ul.skills {
+    margin: 6pt 0 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  ul.skills li {
+    margin: 0 0 2.5pt 0;
+    padding-left: 12pt;
+    text-indent: -12pt;
+    line-height: 1.48;
+  }
+  ul.skills li::before {
+    content: "\25AA";
+    color: #2c3e50;
+    padding-right: 5pt;
+  }
+  .skills .cat { font-weight: bold; }
+  .project { margin: 8pt 0 0 0; }
+  .project-title {
+    font-size: 10pt;
+    font-weight: bold;
+    color: #1a1a1a;
+    margin: 0;
+  }
+  .project-tech {
+    font-size: 8.6pt;
+    font-style: italic;
+    color: #2c3e50;
+    margin: 1pt 0 0 0;
+  }
+  ul.points {
+    margin: 4pt 0 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  ul.points li {
+    margin: 0 0 2pt 0;
+    padding-left: 9pt;
+    text-indent: -9pt;
+    text-align: justify;
+    line-height: 1.47;
+  }
+  ul.points li::before {
+    content: "\2022";
+    color: #2c3e50;
+    padding-right: 5pt;
+  }
+  .education .line { margin: 6pt 0 0 0; line-height: 1.5; }
+  .education .deg { font-weight: bold; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="role">Enterprise Applications Developer | .NET &amp; Integration</div>
+    <div class="contact">
+      <span>ddhia4198@gmail.com</span>
+      <span> | </span>
+      <span class="strong">linkedin.com/in/dhia-eddine-06a659310</span>
+      <span> | </span>
+      <span class="strong">github.com/dhia1111</span>
+      <span>&nbsp;| </span>
+      <span>Dhia Eddine Djarallah</span>
+    </div>
+  </header>
+
+  <hr class="divider">
+
+  <section class="summary">
+    <h2>Professional Summary</h2>
+    <p>Enterprise-minded full-stack engineer specializing in C#, ASP.NET Core (.NET 8), SQL Server, and PostgreSQL, focused on RESTful APIs, web-service integration, and secure, well-documented backend services. I build multi-tenant platforms end-to-end — relational data modeling, role &amp; permission authorization, third-party integrations, and containerized CI/CD delivery — and am eager to apply this foundation to Microsoft Dynamics 365, ERP/CRM customization, and the Power Platform.</p>
+  </section>
+
+  <section class="skills">
+    <h2>Technical Skills</h2>
+    <ul class="skills">
+      <li><span class="cat">Languages &amp; Frameworks:</span> C#, ASP.NET Core (.NET 8), Entity Framework Core, JavaScript, React, Tailwind CSS</li>
+      <li><span class="cat">Data &amp; Integration:</span> SQL Server, PostgreSQL (data modeling), REST APIs, web services (JSON), Swagger / OpenAPI</li>
+      <li><span class="cat">Enterprise &amp; Automation:</span> multi-tenancy, RBAC permissions, Quartz.NET jobs, process automation, Docker, CI/CD</li>
+      <li><span class="cat">Microsoft &amp; Cloud (familiar):</span> Dynamics 365, Power Apps, Power Automate, Dataverse, Azure DevOps</li>
+      <li><span class="cat">Security &amp; Practices:</span> JWT, OAuth2, secure API design, Clean Architecture, unit testing, Git, release &amp; deployment</li>
+    </ul>
+  </section>
+
+  <section class="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <p class="project-title">SubFlow — Multi-Tenant SaaS Platform</p>
+      <p class="project-tech">ASP.NET Core 8 • React • PostgreSQL 14 • EF Core • Docker • GitHub Actions • Quartz.NET</p>
+      <ul class="points">
+        <li>Architected a multi-tenant platform with EF Core global query filters for tenant isolation — a pattern applicable to multi-company ERP/CRM deployments.</li>
+        <li>Modeled 20+ entities (tenants, users, plans, pricing, payments, permissions) with EF Core migrations over PostgreSQL.</li>
+        <li>Built and documented REST APIs for subscriptions, pricing, permissions, users, and analytics with standardized responses.</li>
+        <li>Integrated Stripe Checkout Sessions and signature-verified webhooks; automated email and lifecycle jobs with Quartz.NET.</li>
+        <li>Implemented multi-scheme JWT, Google OAuth, and bit-flag RBAC; containerized with Docker Compose and GitHub Actions CI.</li>
+        <li>Prepared technical specifications and deployment procedures; improved performance with Redis caching on high-read paths.</li>
+      </ul>
+    </div>
+    <div class="project">
+      <p class="project-title">Full-Stack E-Commerce Platform</p>
+      <p class="project-tech">ASP.NET Core 8 • React • PostgreSQL • Docker • Stripe • Cloudinary</p>
+      <ul class="points">
+        <li>Built a 3-tier REST API for products, cart, checkout, users, and transactions with role &amp; permission access control.</li>
+        <li>Integrated Stripe PaymentIntents with 3-D Secure and webhook confirmation, plus tokenized SMTP email verification.</li>
+        <li>Added multi-currency pricing via live exchange rates, address validation (GeoNames), and Swagger / OpenAPI documentation.</li>
+        <li>Containerized the backend with a multi-stage Dockerfile and documented release and deployment steps.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="education">
+    <h2>Education</h2>
+    <div class="line"><span class="deg">Bachelor's Degree in Physics (2021–2025)</span> — analytical, math-driven problem solving applied to software design and systems thinking.</div>
+  </section>
+</body>
+</html>

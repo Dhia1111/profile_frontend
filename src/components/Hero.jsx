@@ -1,51 +1,54 @@
-import { motion } from "framer-motion";
-
 import { styles } from "../styles";
- 
+
 const Hero = () => {
   return (
-    <section className={`relative w-full h-screen mx-auto`}>
+    <section className='relative flex min-h-[100svh] w-full items-center overflow-hidden'>
+      <div className='pointer-events-none absolute inset-x-0 top-0 h-[420px] bg-accent/5' />
+
       <div
-        className={`absolute inset-0 top-[120px]  max-w-7xl mx-auto ${styles.paddingX} flex flex-row items-start gap-5`}
+        className={`relative mx-auto flex w-full max-w-7xl flex-col justify-center pt-28 pb-24 ${styles.paddingX}`}
       >
-        <div className='flex flex-col justify-center items-center mt-5'>
-          <div className='w-5 h-5 rounded-full bg-[#2a344d]' />
-          <div className='w-1 sm:h-80 h-40 darkgreen-gradient' />
-        </div>
+        <div className='flex items-start gap-5'>
+          <div className='mt-2 hidden flex-col items-center sm:flex'>
+            <div className='h-3 w-3 rounded-full bg-accent' />
+            <div className='accent-gradient h-64 w-px' />
+          </div>
 
-        <div>
-         <h1 className={`${styles.heroHeadText} text-white`}>
-  Hi, I'm <span className="text-[#2a344d]">Dhia Eddine</span>
-</h1>
+          <div className='max-w-4xl'>
+            <p className={`${styles.sectionSubText} mb-4`}>Software Engineer · .NET & Backend</p>
 
-<p className={`${styles.heroSubText} mt-2 text-white-100`}>
-  Full-stack developer crafting scalable web systems, multi-tenant SaaS platforms,
-  <br className="sm:block hidden" />
-  and secure e-commerce solutions. From architecture to deployment —
-  <br className="sm:block hidden" />
-  I build software that solves real problems.
-</p>
+            <h1 className={styles.heroHeadText}>
+              Hi, I&apos;m <span className='text-accent'>Dhia Eddine</span>
+            </h1>
 
+            <p className={`${styles.heroSubText} mt-6 max-w-3xl`}>
+              I build reliable backend systems, multi-tenant SaaS platforms, and secure payment flows with ASP.NET Core, PostgreSQL, and React. Featured work: SubFlow.
+            </p>
+
+            <div className='mt-9 flex flex-wrap gap-3'>
+              <a
+                href='#projects'
+                className='rounded-lg bg-accent px-6 py-3 text-sm font-semibold text-primary transition-colors hover:bg-accent-strong'
+              >
+                View projects
+              </a>
+              <a
+                href='#contact'
+                className='rounded-lg border border-white/15 px-6 py-3 text-sm font-semibold text-white-100 transition-colors hover:border-accent hover:text-accent'
+              >
+                Get in touch
+              </a>
+            </div>
+
+            <p className='mt-8 text-sm text-secondary'>
+              Bachelor&apos;s Degree in Physics · Energy Physics · 2021–2025
+            </p>
+          </div>
         </div>
       </div>
 
- 
-      <div className='absolute xs:bottom-10 bottom-32 w-full flex justify-center items-center'>
-        <a href='#about'>
-          <div className='w-[35px] h-[64px] rounded-3xl border-4 border-secondary flex justify-center items-start p-2'>
-            <motion.div
-              animate={{
-                y: [0, 24, 0],
-              }}
-              transition={{
-                duration: 1.5,
-                repeat: Infinity,
-                repeatType: "loop",
-              }}
-              className='w-3 h-3 rounded-full bg-secondary mb-1'
-            />
-          </div>
-        </a>
+      <div className='absolute bottom-7 left-1/2 hidden -translate-x-1/2 text-xs uppercase tracking-[0.24em] text-secondary sm:block'>
+        Scroll
       </div>
     </section>
   );
