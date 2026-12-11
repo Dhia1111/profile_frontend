@@ -1,0 +1,186 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 1.2cm 1.5cm 1.4cm 1.5cm;
+  }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 10pt;
+    line-height: 1.42;
+    color: #111;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 10pt;
+  }
+  h1 {
+    font-size: 18pt;
+    margin: 0 0 4pt 0;
+    letter-spacing: 0.6pt;
+    text-transform: uppercase;
+  }
+  .contact {
+    font-size: 9pt;
+    color: #333;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8pt;
+  }
+  section {
+    margin-top: 10pt;
+  }
+  h2 {
+    font-size: 11pt;
+    margin: 0 0 6pt 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5pt;
+    border-bottom: 1.2pt solid #222;
+    padding-bottom: 1pt;
+  }
+  .summary p {
+    margin: 0;
+    text-align: justify;
+  }
+  ul.skills {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6pt 10pt;
+    list-style: none;
+  }
+  ul.skills li {
+    background: #f4f4f4;
+    border: 1pt solid #e1e1e1;
+    border-radius: 8pt;
+    padding: 2pt 6pt;
+    font-size: 9pt;
+  }
+  .project {
+    margin-bottom: 8pt;
+  }
+  .project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 2pt;
+  }
+  .project-title {
+    font-weight: 700;
+    font-size: 10pt;
+  }
+  .project-tech {
+    font-size: 8.5pt;
+    color: #333;
+    font-style: italic;
+  }
+  .project ul {
+    margin: 2pt 0 0 12pt;
+    padding: 0;
+  }
+  .project li {
+    margin-bottom: 2pt;
+    text-align: justify;
+  }
+  .education {
+    margin-top: 8pt;
+  }
+  .edu-line {
+    display: flex;
+    justify-content: space-between;
+  }
+  .edu-degree {
+    font-weight: 600;
+  }
+  .edu-year {
+    color: #333;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Dhia Eddine Dj</h1>
+    <p class="contact">
+      <span>ddhia4198@gmail.com</span>
+      <span>�</span>
+      <span>linkedin.com/in/dhia-eddine-06a659310</span>
+      <span>�</span>
+      <span>github.com/dhia1111</span>
+    </p>
+  </header>
+  <section class="summary">
+    <h2>Professional Summary</h2>
+    <p>Full-Stack Software Engineer specializing in ASP.NET Core, React, and PostgreSQL. I design scalable RESTful Web APIs, SQL data models with Entity Framework Core, and secure JWT/OAuth flows. Hands-on with Stripe billing, Docker, and CI/CD; I enjoy building reliable, maintainable backend services and clean UI.</p>
+  </section>
+  <section>
+    <h2>Technical Skills</h2>
+    <ul class="skills">
+      <li>C#</li>
+      <li>ASP.NET Core (.NET 8)</li>
+      <li>Entity Framework Core</li>
+      <li>REST APIs</li>
+      <li>React</li>
+      <li>JavaScript/TypeScript</li>
+      <li>PostgreSQL</li>
+      <li>SQL Server</li>
+      <li>Redis</li>
+      <li>Docker/Docker Compose</li>
+      <li>Git/GitHub Actions</li>
+      <li>CI/CD</li>
+      <li>JWT/OAuth2</li>
+      <li>Stripe</li>
+      <li>Tailwind CSS</li>
+      <li>Clean Architecture</li>
+      <li>Vitest</li>
+      <li>Quartz.NET</li>
+      <li>Swagger/OpenAPI</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Projects</h2>
+    <div class="project">
+      <div class="project-header">
+        <div class="project-title">SubFlow � Multi-Tenant SaaS Platform</div>
+        <div class="project-tech">ASP.NET Core 8 � React � PostgreSQL 14 � Docker � GitHub Actions � Quartz.NET</div>
+      </div>
+      <ul>
+        <li>Built multi-tenant SaaS with EF Core global query filters for tenant isolation; tenant context resolved from JWT claims.</li>
+        <li>Modeled 20+ entities (tenants, users, plans, pricing cycles, payments, permissions); implemented migrations.</li>
+        <li>Designed REST APIs for subscriptions, pricing, permissions, users, analytics with standardized ApiResult wrapper and global exception handling.</li>
+        <li>Implemented Stripe Checkout Sessions + webhooks for billing, automatic subscription activation; background jobs for email and lifecycle automation.</li>
+        <li>Added Redis caching for high-read paths; containerized full stack with Nginx and CI pipeline (lint/test/build).</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-header">
+        <div class="project-title">Full-Stack E-Commerce Platform</div>
+        <div class="project-tech">ASP.NET Core 8 � React � PostgreSQL � Docker � Stripe � Cloudinary</div>
+      </div>
+      <ul>
+        <li>Built 3-tier REST API covering products, cart, checkout, users, transactions; secured with HttpOnly-cookie JWT and RBAC.</li>
+        <li>Integrated Stripe PaymentIntents with 3DS and webhook-driven confirmation; implemented email verification via SMTP.</li>
+        <li>Enabled multi-currency pricing via live exchange rates and category/price-range filtering.</li>
+        <li>Containerized backend with multi-stage Dockerfile and documented endpoints with Swagger/OpenAPI.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="education">
+    <h2>Education</h2>
+    <div class="edu-line">
+      <div class="edu-degree">Bachelor's Degree in Physics</div>
+      <div class="edu-year">2021 � 2025</div>
+    </div>
+  </section>
+</body>
+</html>

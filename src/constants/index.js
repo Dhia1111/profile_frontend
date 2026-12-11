@@ -1,237 +1,127 @@
 import {
-  mobile,
   backend,
-  Services,
-  Transformation,
-  web,
-  javascript,
-  typescript,
-  html,
-  css,
-  reactjs,
-  redux,
-  tailwind,
-  nodejs,
-  mongodb,
-  git,
-  figma,
-  docker,
   Securty,
-   jobit,
-  threejs,HRM,
-  subflow
+  Services,
+  jobit,
+  subflow,
+  web,
 } from "../assets";
 
 export const navLinks = [
-  {
-    id: "about",
-    title: "About",
-  },
-  {
-    id: "work",
-    title: "Work",
-  },
-    {
-    id: "projects",
-    title: "Projects",
-  },
-  {
-    id: "contact",
-    title: "Contact",
-  }, 
- 
+  { id: "about", title: "About" },
+  { id: "skills", title: "Skills" },
+  { id: "education", title: "Education" },
+  { id: "experience", title: "Work" },
+  { id: "projects", title: "Projects" },
+  { id: "contact", title: "Contact" },
 ];
 
-const services = [
+export const services = [
   {
-    title: "Web Developer",
-    icon: web,
-    link:"Web_development"
-
-  },
-    
-  {
-    title: ".NET Core Development",
-    icon: mobile,
-        link:"ASP.NET_Core"
-
-  },
-  {
-    title: "Multi-Tenant SaaS Architecture",
+    title: ".NET Backend",
+    description: "REST APIs, data models, and services built with ASP.NET Core 8.",
     icon: backend,
-        link:"Multi-tenancy"
-
   },
   {
-    title: "RESTful API Development & Integrations",
+    title: "Multi-Tenant SaaS",
+    description: "Tenant isolation, plans, permissions, and subscription billing.",
     icon: Services,
-        link:"Software_development"
-
-  },
-];
-
-const technologies = [
-  {
-    name: "HTML 5",
-    icon: html,
   },
   {
-    name: "CSS 3",
-    icon: css,
-  },
-  {
-    name: "JavaScript",
-    icon: javascript,
-  },
-  {
-    name: "TypeScript",
-    icon: typescript,
-  },
-  {
-    name: "React JS",
-    icon: reactjs,
-  },
-  {
-    name: "Redux Toolkit",
-    icon: redux,
-  },
-  {
-    name: "Tailwind CSS",
-    icon: tailwind,
-  },
-  {
-    name: "Node JS",
-    icon: nodejs,
-  },
-  {
-    name: "MongoDB",
-    icon: mongodb,
-  },
-  {
-    name: "Three JS",
-    icon: threejs,
-  },
-  {
-    name: "git",
-    icon: git,
-  },
-  {
-    name: "figma",
-    icon: figma,
-  },
-  {
-    name: "docker",
-    icon: docker,
-  },
-];
-
-const experiences = [
-  {
-    title: "Backend Development That Powers Growth",
-    company_name: "Personal Ecommerce",
-    icon: backend,
-    iconBg: "#383E56",
-    date: "March 2025 - may 2025",
-    points: [
-      "I build robust backend systems using .NET Core 8, designed to handle the demands of modern e-commerce. My work focuses on creating independent RESTful APIs that stay reliable even under heavy traffic, with Microsoft.Data.SqlClient and PostgreSQL powering fast and secure data handling. By integrating features like email verification, location validation with GeoNames, and Stripe payments, I help businesses eliminate pain points like unreliable transactions and poor data accuracy—so they can focus on growth instead of technical headaches.",
-    ],
-  },
-  {
-    title: "Secure Payments and Data Protection",
-    company_name: "Personal Ecommerce",
+    title: "Secure Integrations",
+    description: "JWT/OAuth2, Stripe webhooks, and background jobs.",
     icon: Securty,
-    iconBg: "#E6DEDD",
-    date: "March 2025 - may 2025",
+  },
+  {
+    title: "React Interfaces",
+    description: "Responsive product and admin screens with clean state handling.",
+    icon: web,
+  },
+];
+
+export const skillGroups = [
+  {
+    title: "Backend",
+    items: ["C#", "ASP.NET Core 8", "Entity Framework Core", "REST APIs", "JWT / OAuth2"],
+  },
+  {
+    title: "Data & Integration",
+    items: ["PostgreSQL", "SQL Server", "Redis", "Stripe webhooks", "Swagger / OpenAPI"],
+  },
+  {
+    title: "Architecture",
+    items: ["Multi-tenancy", "RBAC permissions", "Clean Architecture", "Quartz.NET jobs"],
+  },
+  {
+    title: "Frontend & Delivery",
+    items: ["React", "TypeScript", "Tailwind CSS", "Docker", "GitHub Actions"],
+  },
+];
+
+export const education = {
+  degree: "Bachelor's Degree in Physics",
+  focus: "Energy Physics",
+  period: "2021 – 2025",
+  summary:
+    "Analytical, math-driven training applied to software design, data modeling, and systems thinking.",
+  coursework: [
+    "Algorithms & Data Structures",
+    "Binary Systems",
+    "Programming Principles (OOP)",
+  ],
+};
+
+export const experiences = [
+  {
+    title: "SubFlow — Multi-Tenant SaaS Platform",
+    company_name: "Independent project",
+    date: "Portfolio project",
     points: [
-      "For me, security isn’t an afterthought—it’s built into everything I develop. From Stripe with 3D Secure to JWT authentication with rotating and experience-based cookies, I make sure every transaction is safe and every piece of data is protected through encryption. This helps businesses avoid risks like fraud and data breaches, building trust with their customers and staying compliant with industry standards.",
+      "Architected tenant isolation with EF Core global query filters and JWT-based tenant context.",
+      "Modeled 20+ entities for tenants, users, plans, payments, and permissions with PostgreSQL migrations.",
+      "Built REST APIs for subscriptions, pricing, users, and analytics with consistent response handling.",
+      "Integrated Stripe Checkout and signature-verified webhooks; automated email and lifecycle jobs.",
+      "Added Redis caching, Docker Compose, and GitHub Actions for repeatable delivery.",
     ],
   },
   {
-    title: "Technology Aligned with Business Goals",
-    company_name: "Personal Ecommerce",
-    icon: Transformation,
-    iconBg: "#383E56",
-    date: "March 2025 - may 2025",
+    title: "Full-Stack E-Commerce Platform",
+    company_name: "Independent project",
+    date: "Portfolio project",
     points: [
-      "I don’t just write code; I design solutions that solve real business problems. Whether it’s enabling Direct-to-Consumer (D2C) models, building admin dashboards for better control, or implementing shipping and filtering systems to streamline operations, I focus on making technology work for growth. The result? Systems that reduce churn, improve efficiency, and scale with the business.",
+      "Built a three-tier REST API for products, cart, checkout, users, and transactions.",
+      "Secured access with HttpOnly-cookie JWT and role-based permissions.",
+      "Integrated Stripe PaymentIntents with 3-D Secure and webhook confirmation.",
+      "Added multi-currency pricing, address validation, filtering, and Swagger documentation.",
     ],
   },
-
 ];
 
-const testimonials = [
-{/*  {
-    testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Rick proved me wrong.",
-    name: "Sara Lee",
-    designation: "CFO",
-    company: "Acme Co",
-    image: "https://randomuser.me/api/portraits/women/4.jpg",
-  },
+export const projects = [
   {
-    testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Rick does.",
-    name: "Chris Brown",
-    designation: "COO",
-    company: "DEF Corp",
-    image: "https://randomuser.me/api/portraits/men/5.jpg",
-  },
-  {
-    testimonial:
-      "After Rick optimized our website, our traffic increased by 50%. We can't thank them enough!",
-    name: "Lisa Wang",
-    designation: "CTO",
-    company: "456 Enterprises",
-    image: "https://randomuser.me/api/portraits/women/6.jpg",
-  }, */}
-];
-
-const projects = [
-  {
-    name: "Multi-Tenant SaaS Dashboard",
-    description:"A full-featured SaaS subscription management platform built with ASP.NET Core 8 and React. Supports multi-tenant data isolation, Stripe payment processing, configurable pricing plans, permission-based feature access, JWT authentication with Google OAuth, and business analytics dashboards. Designed to let SaaS founders launch subscription products without rebuilding billing infrastructure.",
-       tags: [
-      {
-        name: "ASP.NET Core",
-        color: "bg-gradient-to-r from-purple-500 to-purple-700",
-      },
-      {
-        name: "React",
-        color: "bg-gradient-to-r from-blue-500 to-blue-700",
-      },
-      {
-        name: "PostgreSQL",
-        color: "bg-gradient-to-r from-cyan-500 to-cyan-700",
-      },
-      {
-        name: "Stripe",
-        color: "bg-gradient-to-r from-green-500 to-green-700",
-      },
+    name: "SubFlow — Multi-Tenant SaaS",
+    description:
+      "A .NET 8 platform for subscription products: tenant isolation, plans and permissions, Stripe billing, analytics, and automated lifecycle jobs. The featured project on this portfolio.",
+    tags: [
+      { name: "ASP.NET Core", color: "bg-accent/15 text-accent" },
+      { name: "React", color: "bg-sky-500/15 text-sky-300" },
+      { name: "PostgreSQL", color: "bg-teal-500/15 text-teal-300" },
+      { name: "Docker", color: "bg-slate-500/20 text-slate-200" },
     ],
     image: subflow,
     source_code_link: "https://github.com/Dhia1111/subflow",
+    featured: true,
   },
   {
-    name: "E-Commerce Platform with Secure Payments",
-    description:"A full-stack web application built with a .NET Core backend and React/Next.js frontend, designed for scalable online stores. It includes features like product management, user authentication, Stripe-based secure payments (with 3D Secure), GeoNames-powered location validation, and an admin dashboard for inventory and order control. This platform solves key challenges for online retailers by ensuring secure transactions, smooth shopping experiences, and efficient store management." ,
-       tags: [
-      {
-        name: "react",
-        color: "bg-gradient-to-r from-blue-500 to-blue-700",
-      },
-      {
-        name: "Asp.net Core",
-        color: "bg-gradient-to-r from-green-500 to-green-700",
-      },
-    
+    name: "E-Commerce Platform",
+    description:
+      "A full-stack store with a .NET backend and React interface, including secure Stripe payments, multi-currency pricing, admin workflows, and documented APIs.",
+    tags: [
+      { name: "ASP.NET Core", color: "bg-accent/15 text-accent" },
+      { name: "React", color: "bg-sky-500/15 text-sky-300" },
+      { name: "Stripe", color: "bg-teal-500/15 text-teal-300" },
     ],
     image: jobit,
     source_code_link: "https://github.com/Dhia1111/ecommerce_backend1",
   },
-
-  
-   
- 
 ];
-
-export { services, technologies, experiences, testimonials, projects };

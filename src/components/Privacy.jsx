@@ -1,83 +1,67 @@
 import React from "react";
 import { SectionWrapper } from "../hoc";
 
-   function PrivacyPolicy() {
+function PrivacyPolicy() {
   return (
-    <main className="privacy-page container mx-auto px-4 py-12 max-w-4xl">
-      <h1 className="text-4xl font-bold mb-6">Privacy Policy</h1>
-      <p className="text-sm text-gray-500 mb-10">
-        Last updated: {new Date().toLocaleDateString()}
-      </p>
-
-      <section className="mb-8">
-        <h2 className="text-2xl font-semibold mb-3">1. Introduction</h2>
-        <p className="leading-relaxed">
-          This Privacy Policy explains how we collect, use, and protect your
-          information when you use our website. By accessing this site, you
-          agree to the practices described in this document.
+    <SectionWrapper id='PrivacyPolicy'>
+      <main className='mx-auto max-w-4xl'>
+        <h1 className='text-4xl font-bold text-white'>Privacy Policy</h1>
+        <p className='mb-10 mt-2 text-sm text-secondary'>
+          Last updated: {new Date().toLocaleDateString()}
         </p>
-      </section>
 
-      <section className="mb-8">
-        <h2 className="text-2xl font-semibold mb-3">2. Information We Collect</h2>
-        <ul className="list-disc pl-6 space-y-2">
-          <li>Personal information (name, email, etc.) when you contact us</li>
-          <li>Usage data such as pages visited and time spent on the site</li>
-          <li>Technical data like browser type and device information</li>
-        </ul>
-      </section>
+        <div className='space-y-8 text-[15px] leading-7 text-thertiary'>
+          <section>
+            <h2 className='mb-3 text-xl font-semibold text-white'>1. Introduction</h2>
+            <p>
+              This Privacy Policy explains how information is handled when you use this portfolio website. By accessing this site, you agree to the practices described here.
+            </p>
+          </section>
 
-      <section className="mb-8">
-        <h2 className="text-2xl font-semibold mb-3">3. How We Use Your Data</h2>
-        <ul className="list-disc pl-6 space-y-2">
-          <li>To provide and maintain our services</li>
-          <li>To improve website performance and user experience</li>
-          <li>To communicate important updates or support messages</li>
-        </ul>
-      </section>
+          <section>
+            <h2 className='mb-3 text-xl font-semibold text-white'>2. Information We Collect</h2>
+            <ul className='list-disc space-y-2 pl-6'>
+              <li>Information you provide through the contact form, such as your name and email address.</li>
+              <li>Basic usage data needed to keep the site working and secure.</li>
+            </ul>
+          </section>
 
-      <section className="mb-8">
-        <h2 className="text-2xl font-semibold mb-3">4. Cookies</h2>
-        <p className="leading-relaxed">
-          We may use cookies and similar tracking technologies to enhance your
-          experience. You can disable cookies in your browser settings if you
-          prefer not to allow them.
-        </p>
-      </section>
+          <section>
+            <h2 className='mb-3 text-xl font-semibold text-white'>3. How We Use Your Data</h2>
+            <ul className='list-disc space-y-2 pl-6'>
+              <li>To respond to your message and discuss opportunities or projects.</li>
+              <li>To maintain and improve the website.</li>
+            </ul>
+          </section>
 
-      <section className="mb-8">
-        <h2 className="text-2xl font-semibold mb-3">5. Data Protection</h2>
-        <p className="leading-relaxed">
-          We implement reasonable security measures to protect your personal
-          information, but no online transmission is 100% secure.
-        </p>
-      </section>
+          <section>
+            <h2 className='mb-3 text-xl font-semibold text-white'>4. Third-Party Services</h2>
+            <p>
+              The contact form uses EmailJS to deliver messages. External links on this site, such as GitHub and LinkedIn, are governed by their own privacy policies.
+            </p>
+          </section>
 
-      <section className="mb-8">
-        <h2 className="text-2xl font-semibold mb-3">6. Third-Party Services</h2>
-        <p className="leading-relaxed">
-          We may use trusted third-party tools that collect, monitor, and analyze
-          information to help us improve our services.
-        </p>
-      </section>
+          <section>
+            <h2 className='mb-3 text-xl font-semibold text-white'>5. Your Rights</h2>
+            <p>
+              You may request access to, correction of, or deletion of the personal information you sent through the contact form.
+            </p>
+          </section>
 
-      <section className="mb-8">
-        <h2 className="text-2xl font-semibold mb-3">7. Your Rights</h2>
-        <p className="leading-relaxed">
-          You have the right to request access, correction, or deletion of your
-          personal data. You can contact us at any time to exercise these rights.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-semibold mb-3">8. Contact</h2>
-        <p className="leading-relaxed">
-          If you have any questions about this Privacy Policy, please contact us
-          through the website contact form.
-        </p>
-      </section>
-    </main>
+          <section>
+            <h2 className='mb-3 text-xl font-semibold text-white'>6. Contact</h2>
+            <p>
+              Questions about this policy can be sent to{" "}
+              <a className='text-accent hover:underline' href='mailto:ddhia4198@gmail.com'>
+                ddhia4198@gmail.com
+              </a>
+              .
+            </p>
+          </section>
+        </div>
+      </main>
+    </SectionWrapper>
   );
 }
 
-export default SectionWrapper(PrivacyPolicy,"PrivacyPolicy")
+export default PrivacyPolicy;

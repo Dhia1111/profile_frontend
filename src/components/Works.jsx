@@ -1,109 +1,81 @@
-import React from "react";
-import Tilt from "react-parallax-tilt";
-import { motion } from "framer-motion";
-
 import { styles } from "../styles";
 import { github } from "../assets";
 import { SectionWrapper } from "../hoc";
 import { projects } from "../constants";
-import { fadeIn, textVariant } from "../utils/motion";
 
 const ProjectCard = ({
-  index,
   name,
   description,
   tags,
   image,
   source_code_link,
-}) => {
-  return (
-    <motion.div variants={fadeIn("up", "spring", index * 0.5, 0.75)}>
-      <Tilt
-        options={{
-          max: 45,
-          scale: 1,
-          speed: 450,
-        }}
-        className='bg-tertiary p-5 rounded-2xl sm:w-[360px] w-full'
+  featured,
+}) => (
+  <article
+    className={`w-full rounded-2xl border border-white/10 bg-tertiary p-5 ${
+      featured ? "lg:p-6" : "sm:w-[360px]"
+    }`}
+  >
+    <div className='relative w-full overflow-hidden rounded-xl'>
+      <img
+        src={image}
+        alt={`${name} preview`}
+        className={`w-full object-cover ${featured ? "h-[260px]" : "h-[220px]"}`}
+      />
+
+      <a
+        href={source_code_link}
+        target='_blank'
+        rel='noopener noreferrer'
+        aria-label={`View ${name} source code on GitHub`}
+        className='absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-primary/90 transition-colors hover:bg-accent'
       >
-        <div className='relative w-full h-[230px]'>
-          <img
-            src={image}
-            alt='project_image'
-            className='w-full h-full object-cover rounded-2xl'
-          />
+        <img src={github} alt='' aria-hidden='true' className='h-1/2 w-1/2 object-contain' />
+      </a>
+    </div>
 
-          <div className='absolute inset-0 flex justify-end m-3 card-img_hover'>
-            <div
-              onClick={() => window.open(source_code_link, "_blank")}
-              className='black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer'
-            >
-              <img
-                src={github}
-                alt='source code'
-                className='w-1/2 h-1/2 object-contain'
-              />
-            </div>
-          </div>
-        </div>
+    <div className='mt-5'>
+      <div className='flex flex-wrap items-center gap-3'>
+        <h3 className='text-xl font-semibold text-white'>{name}</h3>
+        {featured && (
+          <span className='rounded-full bg-accent/15 px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-accent'>
+            Featured
+          </span>
+        )}
+      </div>
+      <p className='mt-3 text-sm leading-7 text-secondary'>{description}</p>
+    </div>
 
-        <div className='mt-5'>
-          <h3 className='text-white font-bold text-[24px]'>{name}</h3>
-          <p className='mt-2 text-white text-[14px]'>{description}</p>
-        </div>
-
-        <div className='mt-4 flex flex-wrap gap-2'>
-          {tags.map((tag) => (
-           
-           
-           <p
-              key={`${name}-${tag.name}`}
-              className={`text-[14px] ${tag?.color} text-white`}
-            >
-              #{tag.name}
-            </p>
-
-
-          ))}
-        </div>
-      </Tilt>
-    </motion.div>
-  );
-};
-
-const Works = () => {
-  return (
-    <>
-      <motion.div variants={textVariant()}>
-        <p className={`${styles.sectionSubText} `}>My work</p>
-       <div className="flex flex-row items-center content-start"> 
-        <h2 className={`${styles.sectionHeadText}`}>Projects.</h2>   
-        <span className='hash-span' id="projects"></span>
-        </div>
-
-
-      </motion.div>
-
-      <div className='w-full flex'>
-        <motion.p
-          variants={fadeIn("", "", 0.1, 1)}
-          className='mt-3 text-thertiary text-[17px] max-w-3xl leading-[30px]'
+    <div className='mt-5 flex flex-wrap gap-2'>
+      {tags.map((tag) => (
+        <span
+          key={`${name}-${tag.name}`}
+          className={`rounded-full px-3 py-1.5 text-xs font-medium ${tag.color}`}
         >
-          Following projects showcases my skills and experience through
-          real-world examples of my work. Each project is briefly described with
-          links to code repositories and live demos in it. It reflects my
-          ability to solve complex problems, work with different technologies,
-          and manage projects effectively.
-        </motion.p>
-      </div>
+          {tag.name}
+        </span>
+      ))}
+    </div>
+  </article>
+);
 
-      <div className='mt-20 flex flex-wrap gap-7'>
-        {projects.map((project, index) => (
-          <ProjectCard key={`project-${index}`} index={index} {...project} />
-        ))}
-      </div>
-    </>
-  );
-};
+const Works = () => (
+  <SectionWrapper id='projects'>
+    <div>
+      <p className={styles.sectionSubText}>Portfolio</p>
+      <h2 className={`${styles.sectionHeadText} mt-2`}>Projects.</h2>
+    </div>
 
-export default SectionWrapper(Works, "work");
+    <p className='mt-6 max-w-3xl text-[17px] leading-8 text-thertiary'>
+      Two projects that show how I approach backend architecture, data modeling, secure payments, and clean delivery.
+    </p>
+
+    <div className='mt-12 flex flex-wrap gap-7'>
+      {projects.map((project) => (
+        <ProjectCard key={project.name} {...project} />
+      ))}
+    </div>
+  </SectionWrapper>
+);
+
+export default Works;
